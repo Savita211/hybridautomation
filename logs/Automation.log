@@ -1,0 +1,25 @@
+2026-05-31 10:48:10 INFO  base.BaseTest - Launched app succesfullu
+2026-05-31 10:50:17 INFO  base.BaseTest - Launched app succesfullu
+2026-05-31 11:02:39 INFO  base.BaseTest - Launched app succesfullu
+2026-05-31 11:02:40 INFO  base.BaseTest - page title validated successfully
+2026-05-31 11:02:41 INFO  base.BaseTest - error message is displayed
+2026-05-31 11:02:42 INFO  base.BaseTest - error message locked out is diplsyed successfully
+2026-05-31 11:02:42 INFO  base.BaseTest - url contains inventory successfully
+2026-06-02 17:32:33 INFO  base.BaseTest - Launched app succesfullu
+2026-06-02 17:32:33 INFO  base.BaseTest - page title validated successfully
+2026-06-02 17:32:33 INFO  base.BaseTest - error message is displayed
+2026-06-02 17:32:34 INFO  base.BaseTest - error message locked out is diplsyed successfully
+2026-06-02 17:32:35 INFO  base.BaseTest - url contains inventory successfully
+2026-06-11 08:18:46 INFO  base.BaseTest - Launched app succesfullu
+2026-06-11 08:18:46 INFO  base.BaseTest - page title validated successfully
+2026-06-11 08:18:48 INFO  base.BaseTest - error message is displayed
+2026-06-11 08:18:49 INFO  base.BaseTest - error message locked out is diplsyed successfully
+2026-06-11 08:18:50 INFO  base.BaseTest - url contains inventory successfully
+2026-06-11 08:35:48 INFO  base.BaseTest - Launched app succesfullu
+2026-06-11 08:35:48 INFO  base.BaseTest - page title validated successfully
+2026-06-11 08:35:50 INFO  base.BaseTest - error message locked out is diplsyed successfully
+2026-06-11 08:35:51 INFO  base.BaseTest - url contains inventory successfully
+2026-06-11 08:36:54 INFO  base.BaseTest - Launched app succesfullu
+2026-06-11 08:36:54 INFO  base.BaseTest - page title validated successfully
+2026-06-11 08:36:55 INFO  base.BaseTest - error message locked out is diplsyed successfully
+2026-06-11 08:36:56 INFO  base.BaseTest - url contains inventory successfully

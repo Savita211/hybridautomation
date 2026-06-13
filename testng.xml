@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="TestNG.grouping"/>
+      <class name="TestNG.annotations"/>
+      <class name="uiTest.LaunchAppTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
